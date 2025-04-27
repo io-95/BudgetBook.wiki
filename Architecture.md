@@ -1,6 +1,6 @@
 ### 1. [Introduction and Goals markdown](https://github.com/io-95/BudgetBook/wiki/Architecture-%E2%80%90-Introduction-and-Goals)
 
-### 2. [Context Boundary markdown](https://github.com/io-95/BudgetBook/wiki/Architecture--%E2%80%90-2.-Context-Boundary)
+### 2. [Context Boundary markdown](https://github.com/io-95/BudgetBook/wiki/Architecture--%E2%80%90-Context-Boundary)
 
 ### 3. [Building Block View](https://github.com/io-95/BudgetBook/wiki/Architecture-%E2%80%90-3.-Building-Block-View)
 
