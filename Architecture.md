@@ -1,1 +1,1 @@
-[1. Introduction and Goals markdown](Architecture - 1. Introduction and Goals markdown)
+[1. Introduction and Goals markdown](/Architecture - 1. Introduction and Goals markdown)
