@@ -1,4 +1,4 @@
-### 1. [Introduction and Goals markdown](https://github.com/io-95/BudgetBook/wiki/Architecture-%E2%80%90-1.-Introduction-and-Goals-markdown)
+### 1. [Introduction and Goals markdown](https://github.com/io-95/BudgetBook/wiki/Architecture-%E2%80%90-Introduction-and-Goals)
 
 ### 2. [Context Boundary markdown](https://github.com/io-95/BudgetBook/wiki/Architecture--%E2%80%90-2.-Context-Boundary)
 
