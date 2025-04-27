@@ -11,6 +11,3 @@ List the most important goals for the system, e.g.:
 - Simple and user-friendly interface
 - Data safety through auto-saving
 - Easy extension towards GUI applications
-
-## 1.3 Non-Goals (Optional)
-Clarify what the system will **not** do (e.g., "No multi-user support planned").
