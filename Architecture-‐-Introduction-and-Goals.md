@@ -1,13 +1,15 @@
 # 1. Introduction and Goals
 
+As described in the [Home page](https://github.com/io-95/BudgetBook/wiki), the goal of the BudgetBook project is to practice the C# programming language and to gain experience with the complete software engineering lifecycle.
+
 ## 1.1 Motivation
-Describe why the BudgetBook project exists.
-- What problems does it solve?
-- Why is it valuable to the user?
+The primary motivation for this project is to provide users with a lightweight and easy-to-use application for tracking incomes and expenses.
+Additionally, the application will allow saving user entries persistently in a JSON file for future reference.
+Key advantages for users include a simple user interface and a modular, lightweight architecture designed for future extensions.
 
 ## 1.2 Goals
-List the most important goals for the system, e.g.:
+- The most important goals for the system are:
 - Easy tracking of incomes and expenses
 - Simple and user-friendly interface
-- Data safety through auto-saving
-- Easy extension towards GUI applications
+- Data safety through automatic saving
+- Easy extension towards graphical user interfaces (GUI)
