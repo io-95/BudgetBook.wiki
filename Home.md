@@ -1,4 +1,4 @@
-Welcome to the BudgetBook wiki!
+#Welcome to the BudgetBook wiki!
 
 My motivation to create the BudgetBook project is primarily to have a project which I can use to practice C# while I'm learning it. Also I aim to practice the lifecycle of the software development process, from requirements engineering to testing.
 
