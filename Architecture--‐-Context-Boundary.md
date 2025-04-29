@@ -6,7 +6,7 @@
 - **Console**: Current interface for user interaction.
 
 ## 2.2 Context Diagram (Optional)
-![Context View](/home/ibrahimo/Schreibtisch/Kontextabgrenzung.drawio.png)
+![Context View](/home/ibrahimo/Schreibtisch/Kontextabgrenzung.png)
 
 ## 2.3 Interfaces
 Describe any external interfaces, e.g.:
