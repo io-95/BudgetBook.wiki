@@ -6,8 +6,7 @@
 - **Console**: Current interface for user interaction.
 
 ## 2.2 Context Diagram (Optional)
-Insert a simple diagram showing:
-- User → Console Interface → Application Core → JSON Persistence
+![Context View](~/Schreibtisch/Kontextabgrenzung.drawio.png)
 
 ## 2.3 Interfaces
 Describe any external interfaces, e.g.:
