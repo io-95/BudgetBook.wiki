@@ -5,8 +5,8 @@
 - **Future GUI**: Planned as an additional user interface.
 - **Console**: Current interface for user interaction.
 
-## 2.2 Context Diagram (Optional)
-![Context View](/home/ibrahimo/Schreibtisch/Kontextabgrenzung.png)
+## 2.2 Context Diagram
+![Kontextabgrenzung](https://github.com/user-attachments/assets/228bc215-e56f-4679-be8e-2aa957653bcb)
 
 ## 2.3 Interfaces
 Describe any external interfaces, e.g.:
