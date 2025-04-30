@@ -1,7 +1,7 @@
 # 2. Context Boundary
 
 ## 2.1 External Systems
-- **JSON File**: Used for persisting and loading transaction data.
+- **JSON File**: Used for persisting and loading and saving transaction data.
 - **Future GUI**: Planned as an additional user interface.
 - **Console**: Current interface for user interaction.
 
@@ -13,6 +13,16 @@ Name          | Descriptoine
 | JSON file   | Persistent file used to store transaction data in JSON format |
 
 ## 2.3 Interfaces
-Describe any external interfaces, e.g.:
-- File path structure for JSON
-- Command line inputs and outputs
+- Users can specify the file location using the `-p` parameter when launching BudgetBook.
+- The command line interface is intentionally kept simple: the user selects actions by entering a single digit corresponding to the desired command, as shown below:
+``` 
+[1] Add income, [2] Add expense, [3] Show report, [0] Exit
+```
+Output will be displayed in a simple table format, for example:
+```
+Date       | Description       | Type(+/-) Amount |
+---------------------------------------------------
+2025-04-30 | Coffee            | -            3.50| 
+2025-04-30 | Freelance project | +          250.00|
+```
+- The Descriptions may be up to 200 characters long.
