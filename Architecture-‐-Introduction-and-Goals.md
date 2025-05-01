@@ -10,9 +10,7 @@ Key advantages for users include a simple user interface and a modular, lightwei
 ## 1.2 Goals
 The most important goals for the system are:
 
-|Priority|                                                      |
----------|-------------------------------------------------------
-|1.      |Easy tracking of incomes and expenses                 |
-|2.      |Simple and user-friendly interface                    |
-|3.      |Data safety through automatic saving                  |
-|4.      |Easy extension towards graphical user interfaces (GUI)|
+- Easy tracking of incomes and expenses
+- Simple and user-friendly interface
+- Data safety through automatic saving
+- Easy extension towards graphical user interfaces (GUI)
