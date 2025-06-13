@@ -13,7 +13,7 @@ Name          | Descriptoine
 | JSON file   | Persistent file used to store transaction data in JSON format |
 
 ## 2.3 Interfaces
-- Users can specify the file location using the `-p` parameter when launching BudgetBook.
+- Users can specify the folder location using the `-p` parameter when launching BudgetBook.
 - The command line interface is intentionally kept simple: the user selects actions by entering a single digit corresponding to the desired command, as shown below:
 ``` 
 [1] Add income, [2] Add expense, [3] Show report, [0] Exit
