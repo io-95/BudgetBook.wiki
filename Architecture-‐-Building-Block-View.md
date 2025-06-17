@@ -28,4 +28,4 @@ The goal is to provide a clear understanding of how the major components of Budg
 
 
 ## 3.3 Building Block Diagram
-![Bausteinansicht](https://github.com/user-attachments/assets/1b0915e7-81b9-439d-b7e4-8306e0baf6a3)
+![Bausteinansicht](https://github.com/user-attachments/assets/f59eef2f-1d75-42b1-bb86-cb1c41e0b61b)
