@@ -48,8 +48,8 @@ The following branching strategy applies:
   - Branches should be based on `dev`.
 
 ### Example branch names:
-- `feature/add-reporting`
-- `bugfix/fix-date-filter`
+- `feature/add_reporting`
+- `bugfix/fix_date_filter`
 
 ---
 
