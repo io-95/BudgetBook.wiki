@@ -53,7 +53,7 @@ The following branching strategy applies:
 
 ---
 
-## 4. Commit Guidelines (optional but recommended)
+## 4. Commit Guidelines
 
 To ensure clear project history:
 
