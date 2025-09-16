@@ -69,7 +69,7 @@ To ensure clear project history:
 - Build with `dotnet build`, run with `dotnet run`
 - Data is persisted via local JSON file (planned: switchable DB backends)
 
-[//]: # (## 5. Code Reviews \(recommended if working in a team\))
+[//]: # (## 6. Code Reviews \(recommended if working in a team\))
 
 [//]: # (- All changes must be reviewed before being merged into `main`.)
 [//]: # (- At least one peer or reviewer should verify:)
